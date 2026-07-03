@@ -1,0 +1,11 @@
+<%# This is essentially to make you not repeat yourself in multiple views.
+  # This connects to the 'new' and 'edit' file.
+%>
+
+<%= form_for(restaurant) do |f| %>
+  <%= f.label :name %>
+  <%= f.text_field :name %>
+  <%= f.label :rating %>
+  <%= f.number_field :rating %>
+  <%= f.submit %>
+<% end %>

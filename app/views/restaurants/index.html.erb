@@ -2,6 +2,8 @@
 
 <ul>
   <% @restaurants.each do |restaurant| %>
-    <li><%= "#{restaurant.name} - #{restaurant.rating} stars" %></li>
+    <li><%= link_to "#{restaurant.name} - #{restaurant.rating} stars", restaurant_path(restaurant) %></li>
   <% end %>
 </ul>
+
+<%= link_to "Add a restaurant, maybe 👀?", restaurants_new_path %>
